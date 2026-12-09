@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4c52bf7823ea27a38e9ad0b205750a61",
+    "content-hash": "9b204eba89058e25b7aebacf49d21c5d",
     "packages": [
         {
             "name": "blade-ui-kit/blade-heroicons",
@@ -1596,16 +1596,16 @@
         },
         {
             "name": "dpb/laravel-datahub-sync",
-            "version": "v12.5.0",
+            "version": "v12.5.3",
             "source": {
                 "type": "git",
                 "url": "git@github.com:dp-bratislava/laravel-datahub-sync.git",
-                "reference": "fe30aa6b0a15ba64b212e970b69e1f5ffc421028"
+                "reference": "050a1232d7a45b5b3f4ff4e496a60080b74b350d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dp-bratislava/laravel-datahub-sync/zipball/fe30aa6b0a15ba64b212e970b69e1f5ffc421028",
-                "reference": "fe30aa6b0a15ba64b212e970b69e1f5ffc421028",
+                "url": "https://api.github.com/repos/dp-bratislava/laravel-datahub-sync/zipball/050a1232d7a45b5b3f4ff4e496a60080b74b350d",
+                "reference": "050a1232d7a45b5b3f4ff4e496a60080b74b350d",
                 "shasum": ""
             },
             "require": {
@@ -1651,10 +1651,10 @@
                 "dpb"
             ],
             "support": {
-                "source": "https://github.com/dp-bratislava/laravel-datahub-sync/tree/v12.5.0",
+                "source": "https://github.com/dp-bratislava/laravel-datahub-sync/tree/v12.5.3",
                 "issues": "https://github.com/dp-bratislava/laravel-datahub-sync/issues"
             },
-            "time": "2026-03-12T15:17:28+00:00"
+            "time": "2026-12-08T14:12:23+00:00"
         },
         {
             "name": "dpb/laravel-user-admin",
