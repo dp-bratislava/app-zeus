@@ -92,12 +92,12 @@ class WorkActivityReport3 extends Snapshot
 
             // sap codes
             'group_sap_code' => 'tis.task_item_group_sap_code',
-            'activity_sap_code' => 'CASE 
-                WHEN hrc.department_code IN (5400, 5621, 5622) THEN spc.elek
-                WHEN hrc.department_code IN (5522, 5521) THEN spc.tbus
-                WHEN hrc.department_code IN (7213, 7223, 7233) THEN spc.abus
-                ELSE "" 
-            END',
+            'activity_sap_code' => "CASE 
+                WHEN hrc.department_code IN ('5400', '5621', '5622') THEN spc.elek
+                WHEN hrc.department_code IN ('5522', '5521') THEN spc.tbus
+                WHEN hrc.department_code IN ('7213', '7223', '7233') THEN spc.abus
+                ELSE '' 
+            END",
 
             // task snapshot
             'task_date' => 'tis.task_date',
